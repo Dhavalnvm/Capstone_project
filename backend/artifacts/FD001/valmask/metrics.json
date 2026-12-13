@@ -1,0 +1,72 @@
+{
+  "subset": "FD001",
+  "cap": 125,
+  "use_health": true,
+  "quick": false,
+  "window": 30,
+  "lgbm_cycle": true,
+  "sensors": [
+    "s2",
+    "s3",
+    "s4",
+    "s7",
+    "s8",
+    "s9",
+    "s11",
+    "s12",
+    "s13",
+    "s15",
+    "s17",
+    "s20",
+    "s21"
+  ],
+  "weights": {
+    "cnn": 0.15000000000000002,
+    "lstm": 0.85
+  },
+  "qhat": -2.129068374633789,
+  "engines": {
+    "val": 15,
+    "calib": 15,
+    "train": 70
+  },
+  "val_rmse_degrading": {
+    "lgbm": 13.800579600748796,
+    "cnn": 14.182658591485133,
+    "lstm": 11.997779413224242,
+    "ensemble": 11.908236634673967
+  },
+  "test": {
+    "cnn": {
+      "rmse": 17.49833916808959,
+      "nasa": 421.6072063500116,
+      "rmse_capped_truth": 15.77440768233192,
+      "nasa_capped_truth": 342.80547787140046
+    },
+    "lstm": {
+      "rmse": 15.89525146481316,
+      "nasa": 350.0450369619809,
+      "rmse_capped_truth": 14.211034633910973,
+      "nasa_capped_truth": 288.1306582633596
+    },
+    "lgbm": {
+      "rmse": 13.881650988302816,
+      "nasa": 297.1095381458511,
+      "rmse_capped_truth": 12.682847104928149,
+      "nasa_capped_truth": 268.6839557695562
+    },
+    "ensemble": {
+      "rmse": 15.917924716674735,
+      "nasa": 346.41541178883585,
+      "rmse_capped_truth": 14.20129069466459,
+      "nasa_capped_truth": 283.11087332610816,
+      "raw_band_coverage": 0.87
+    },
+    "conformal": {
+      "coverage": 0.82,
+      "mean_width": 32.462032318115234,
+      "nominal": 0.8
+    }
+  },
+  "seconds": 39.7
+}

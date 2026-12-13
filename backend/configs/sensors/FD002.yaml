@@ -1,0 +1,101 @@
+subset: FD002
+selected:
+- s2
+- s3
+- s4
+- s6
+- s7
+- s8
+- s9
+- s11
+- s12
+- s13
+- s15
+- s17
+- s20
+- s21
+report:
+  s1:
+    std: 0.0
+    trend: 0.003
+    decision: constant
+  s2:
+    std: 1.00001
+    trend: 0.61
+    decision: kept
+  s3:
+    std: 1.00001
+    trend: 0.594
+    decision: kept
+  s4:
+    std: 1.00001
+    trend: 0.735
+    decision: kept
+  s5:
+    std: 0.0
+    trend: 0.0
+    decision: constant
+  s6:
+    std: 1.00001
+    trend: 0.367
+    decision: kept
+  s7:
+    std: 1.00001
+    trend: 0.494
+    decision: kept
+  s8:
+    std: 1.00001
+    trend: 0.41
+    decision: kept
+  s9:
+    std: 1.00001
+    trend: 0.408
+    decision: kept
+  s10:
+    std: 0.92216
+    trend: 0.071
+    decision: no consistent trend
+  s11:
+    std: 1.00001
+    trend: 0.79
+    decision: kept
+  s12:
+    std: 1.00001
+    trend: 0.52
+    decision: kept
+  s13:
+    std: 1.00001
+    trend: 0.411
+    decision: kept
+  s14:
+    std: 1.00001
+    trend: 0.24
+    decision: no consistent trend
+  s15:
+    std: 1.00001
+    trend: 0.724
+    decision: kept
+  s16:
+    std: 0.3887
+    trend: 0.127
+    decision: no consistent trend
+  s17:
+    std: 1.00001
+    trend: 0.622
+    decision: kept
+  s18:
+    std: 0.0
+    trend: 0.0
+    decision: constant
+  s19:
+    std: 0.0
+    trend: 0.005
+    decision: constant
+  s20:
+    std: 1.00001
+    trend: 0.463
+    decision: kept
+  s21:
+    std: 1.00001
+    trend: 0.458
+    decision: kept

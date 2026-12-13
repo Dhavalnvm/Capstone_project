@@ -1,0 +1,31 @@
+# expect_tool: the first tool the router should pick. check_final: true means the full run must end verified.
+- {q: "What is the critical alert threshold?", expect_tool: search_docs, check_final: true}
+- {q: "What is the warning alert threshold?", expect_tool: search_docs}
+- {q: "What is the health_watch threshold?", expect_tool: search_docs}
+- {q: "How was the C-MAPSS data generated?", expect_tool: search_docs}
+- {q: "What does the paper say about fault modes?", expect_tool: search_docs}
+- {q: "Which engines are most at risk?", expect_tool: fleet_summary, check_final: true}
+- {q: "Show me the riskiest engines in the fleet", expect_tool: fleet_summary}
+- {q: "How many engines are critical right now?", expect_tool: fleet_summary}
+- {q: "Which engines need removal soon?", expect_tool: fleet_summary}
+- {q: "List the top 5 engines by risk", expect_tool: fleet_summary}
+- {q: "What is the RUL of engine 42?", expect_tool: get_engine_rul, check_final: true}
+- {q: "How long does engine 7 have left?", expect_tool: get_engine_rul}
+- {q: "What is the remaining life of unit 82?", expect_tool: get_engine_rul}
+- {q: "Why is engine 42 degrading?", expect_tool: explain_engine, check_final: true}
+- {q: "Which sensors are drifting on engine 56?", expect_tool: explain_engine}
+- {q: "Explain the degradation of unit 41", expect_tool: explain_engine}
+- {q: "Compare the removal policies at a 20:1 cost ratio", expect_tool: simulate_policy, check_final: true}
+- {q: "How does the p10 threshold policy compare with a fixed schedule?", expect_tool: simulate_policy}
+- {q: "What is the cost of each policy at a ratio of 5?", expect_tool: simulate_policy}
+- {q: "How many unscheduled removals does the oracle policy avoid?", expect_tool: simulate_policy}
+- {q: "Run the policy simulation at 10:1", expect_tool: simulate_policy}
+- {q: "What should I do about a critical alert on engine 42?", expect_tool: search_docs}
+- {q: "What is the SOP for escalating an engine?", expect_tool: search_docs}
+- {q: "Which model is running for FD001?", expect_tool: search_docs}
+- {q: "What is the RUL cap?", expect_tool: search_docs}
+- {q: "How is the interval coverage calibrated?", expect_tool: search_docs}
+- {q: "Is engine 100 in a critical state?", expect_tool: get_engine_rul}
+- {q: "Give me the three engines with the lowest p10", expect_tool: fleet_summary}
+- {q: "What would a 50:1 cost ratio change in the policy comparison?", expect_tool: simulate_policy}
+- {q: "How many sensors are used for FD001?", expect_tool: search_docs}

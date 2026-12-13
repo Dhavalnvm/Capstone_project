@@ -1,0 +1,64 @@
+
+[project]
+name = "rul-turbofan-backend"
+version = "0.1.0"
+description = "RUL prediction on NASA C-MAPSS with live scoring, FastAPI and a local RAG assistant"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "scipy>=1.11",
+    "scikit-learn>=1.4",
+    "lightgbm>=4.3",
+    "joblib>=1.3",
+    "pyyaml>=6.0",
+    "pyarrow>=15",
+    "mlflow>=2.12",
+    "python-dotenv>=1.0",
+    "clickhouse-connect>=0.7",
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.29",
+    "sse-starlette>=2.0",
+    "pydantic>=2.6",
+    "langchain>=0.3",
+    "langchain-core>=0.3",
+    "langchain-ollama>=0.2",
+    "langchain-chroma>=0.1",
+    "langchain-text-splitters>=0.3",
+    "langgraph>=0.2.50",
+    "chromadb>=0.5",
+    "pypdf>=4.0",
+    "torch>=2.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "ruff>=0.4",
+    "mypy>=1.10",
+    "pandas-stubs",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["rul*", "db*", "live*", "agent*", "rag*", "api*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true

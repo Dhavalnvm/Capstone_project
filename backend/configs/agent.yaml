@@ -1,0 +1,7 @@
+chat_model: qwen2.5:7b                 # env OLLAMA_CHAT_MODEL overrides
+embed_model: bge-m3:567m               # the tag you pulled; env OLLAMA_EMBED_MODEL overrides
+num_ctx: 4096
+temperature: 0.1
+retrieval_k: 4
+max_tool_rows: 15                      # cap on rows a tool returns to the LLM
+min_score: 0.48                        # passages below this cosine similarity are dropped

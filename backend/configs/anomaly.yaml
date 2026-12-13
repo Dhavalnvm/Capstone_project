@@ -1,0 +1,10 @@
+enabled: true
+healthy_frac: 0.25             # first 25% of each training engine's life counts as healthy
+iforest:
+  n_estimators: 200
+  contamination: auto
+autoencoder:
+  hidden: [16, 8]
+  epochs: 30
+  lr: 0.001
+  batch_size: 512

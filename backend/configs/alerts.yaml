@@ -1,0 +1,5 @@
+# thresholds on the lower-quantile (p10) RUL, in cycles
+critical: 15
+warning: 30
+watch: 60
+health_watch: 0.7              # health score above this raises at least "watch"

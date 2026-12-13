@@ -1,0 +1,23 @@
+# expect_type: doc_type that must appear in the top-k hits. expect_text: optional lowercase keyword in a hit.
+# expect_none: true means the question is off-topic and the retriever should return nothing.
+# The SOP keywords are my guesses at your generated SOPs. Adjust after the first run.
+- {q: "What is the critical alert threshold?", expect_type: sop, expect_text: "15"}
+- {q: "When is a warning alert raised?", expect_type: sop, expect_text: "30"}
+- {q: "What does a watch alert mean?", expect_type: sop}
+- {q: "What should the reliability lead do on a critical alert?", expect_type: sop}
+- {q: "How is an engine escalated for removal?", expect_type: sop}
+- {q: "How is the cost of an unscheduled removal compared with a planned one?", expect_type: sop}
+- {q: "How often are the models retrained or reviewed?", expect_type: sop}
+- {q: "What does the health score between 0 and 1 mean?", expect_type: sop}
+- {q: "How was damage propagation simulated in C-MAPSS?", expect_type: reference}
+- {q: "What are the four C-MAPSS sub-datasets?", expect_type: reference}
+- {q: "How many sensors does C-MAPSS record?", expect_type: reference}
+- {q: "Which fault modes are in FD003 and FD004?", expect_type: reference}
+- {q: "What is the health index in the damage propagation model?", expect_type: reference}
+- {q: "What operating conditions are used in FD002?", expect_type: reference}
+- {q: "What is the NASA scoring function?", expect_type: reference}
+- {q: "What columns are in the C-MAPSS text files?", expect_type: reference}
+- {q: "What is the RMSE of the FD001 ensemble?", expect_type: model_card}
+- {q: "Which model is active for FD001?", expect_type: model_card}
+- {q: "What is the best pasta recipe?", expect_none: true}
+- {q: "Who won the football match yesterday?", expect_none: true}

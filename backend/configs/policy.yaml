@@ -1,0 +1,7 @@
+fixed_cycles: [100, 120, 140, 160]     # fixed-schedule removal cycle (swept)
+margins: [10, 20, 30, 40]              # threshold policy: remove when p10 RUL <= margin
+oracle_margin: 2                       # oracle removes this many cycles before true failure
+cost_ratios: [1, 2, 5, 10, 20, 50]     # AOG cost / early-removal cost (swept)
+removal_cost: 1.0                      # normalised cost of one planned removal
+life_ref_cycles: 200                   # wasted life is costed as removal_cost * wasted / life_ref
+reference_fixed: 120

@@ -1,0 +1,19 @@
+cap: 125                       # piecewise-linear RUL cap (compare 115 / 125 / 135)
+window: 30
+seed: 42
+conformal_alpha: 0.2           # 10/90 band = 80% nominal interval
+val_frac: 0.15                 # engines held out for early stopping and ensemble weights
+calib_frac: 0.15               # engines held out for conformal calibration and policy simulation
+n_clusters:                    # operating conditions per subset
+  FD001: 1
+  FD002: 6
+  FD003: 1
+  FD004: 6
+expected_engines:
+  FD001: {train: 100, test: 100}
+  FD002: {train: 260, test: 259}
+  FD003: {train: 100, test: 100}
+  FD004: {train: 249, test: 248}
+sensor_selection:
+  min_std: 1.0e-6              # after per-condition normalisation
+  min_trend: 0.3               # |mean per-engine Spearman(sensor, cycle)|
